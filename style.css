@@ -1,0 +1,16 @@
+@font-face{font-family:Cormorant;src:url(cormorant.ttf);font-display:swap}
+:root{--ink:#1c1815;--sub:#6a6058;--line:#ddd5c9;--wine:#6b1a1a}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.95 "Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;-webkit-text-size-adjust:100%}
+header,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding-top:1.75rem;text-align:center}
+.mark{font:2rem/1 Cormorant,serif;letter-spacing:.28em;margin-right:-.28em;color:var(--ink);text-decoration:none}
+h1{font-size:1.65rem;font-weight:500;line-height:1.55;margin:2.75rem 0 1rem}
+h2{font-size:1.15rem;font-weight:600;line-height:1.6;margin:2.5rem 0 .5rem}
+p{margin:0 0 1rem}ul{padding-left:1.3rem;margin:0 0 1rem}li{margin:.35rem 0}
+a{color:var(--wine);text-underline-offset:.2em}
+.hero{text-align:center}.hero h1{font-size:clamp(1.7rem,6.4vw,2.35rem);margin-top:3rem}
+.hero p{color:var(--sub)}.badge{display:inline-block;margin:.75rem 0 2.5rem}.badge img{height:52px;display:block}
+.shot{display:block;width:min(100%,19rem);height:auto;margin:1.25rem auto 0;border:1px solid var(--line);border-radius:3px}
+section{border-top:1px solid var(--line);padding:2.5rem 0;text-align:center}section h2{font-size:1.4rem;font-weight:500;margin:0 0 .5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.5rem;padding-bottom:3rem;font-size:.95rem;color:var(--sub)}footer a{display:inline-block;margin-right:1.25rem;padding:.4rem 0}
